@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Длинные нарды • Игра на двоих</title>
+<link rel="stylesheet" href="/style.css">
+<header><div class="logo"><i></i><i></i></div><h1>Длинные нарды</h1>
+<button id="rules" data-icon="book">Правила</button><button id="sound" aria-label="Звук"></button></header>
+<main>
+<section id="board" aria-label="Доска">
+<div class="field"><div class="bar"></div><div id="points"></div><div id="dice"></div></div>
+</section>
+<aside>
+<section class="invite"><svg viewBox="0 0 90 76" width="82" fill="none"><g transform="rotate(-16 34 37)"><rect x="7" y="12" width="50" height="43" rx="15" fill="#b494ff"/><path d="M15 46v19l18-14" fill="#b494ff"/><path d="M20 31h23M20 39h13" stroke="#573c8c" stroke-width="4" stroke-linecap="round"/></g><g transform="rotate(12 60 43)"><rect x="36" y="23" width="47" height="40" rx="14" fill="#ffa4b9"/><path d="M74 56v15L60 60" fill="#ffa4b9"/><path d="M59 54C36 39 53 29 59 38C66 29 82 39 59 54" fill="#fff1ee"/></g></svg>
+<h2 id="inviteTitle">Игра вдвоём</h2><p id="subtitle">На разных устройствах</p>
+<button id="invite" data-icon="link">Пригласить по ссылке</button></section>
+<section class="panel">
+<button id="mode" data-icon="bot">С компьютером</button>
+<div id="players"></div>
+<div class="controls"><div id="status" aria-live="polite"></div><div class="row"><button id="act"></button><button id="undo" data-icon="undo" aria-label="Отменить ход" title="Отменить ход"></button></div></div>
+</section>
+<button id="reset" data-icon="plus">Новая игра</button>
+</aside>
+</main>
+<dialog id="dialog"><button id="close" aria-label="Закрыть">×</button><div id="content"></div></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="/app.js"></script></html>
